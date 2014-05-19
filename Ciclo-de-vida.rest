@@ -1,0 +1,39 @@
+Ciclo de vida
+=============
+
+Nomenclatura
+------------
+
+A identificação do *release* de uma versão da especificação segue o esquema *principal.revisão*, aonde:
+
+* *principal*: Valor que dá nome a versão, e pode conter mudanças estruturais no esquema de dados.
+* *revisão*: São correções de bugs ou outras alterações retrocompatíveis no *XML Schema*.
+
+
+Releases
+--------
+
+1. Serão disponibilizadas novas versões com um calendário fixo, com as datas a definir. A idéia é que os 
+   releases sejam diponibilizados a cada seis meses.
+2. Versões de correção serão disponibilizadas sob demanda, e serão aplicadas automaticamente na URL de 
+   referência da versão. i.e.: A URL `http://static.scielo.org/sps/schema/SciELO-journalpublishing1.xsd` 
+   sempre apontará para a revisão mais recente da versão principal, no caso da versão `1`.
+3. Serão suportadas duas versões simultaneamente, a mais recente e a imediatamente anterior. e.g.:
+   v1.x, v2.x e v3.x, serão suportadas as versões v2.x e v3.x.
+4. Por `suportar` entenda dar manutenção aos códigos, documentação e comunidade de usuários (lista scielo-xml).
+
+
+O ítem 3 assume que aplicações que recebem pacotes SPS de entidades externas, o Balaio por exemplo, devem ser 
+compatíveis com as duas versões da especificação que estão valendo no momento.
+
+
+
+Mudanças
+--------
+
+As solicitações de mudanças devem ser realizadas pela ferramenta de *issue tracking* do repositório do projeto[1], 
+e as discussões poderão ocorrer em paralelo na lista *scielo-xml-sig*. As mudanças que envolvem aspectos estruturais
+do modelo de dados serão incorporadas na próxima *versão principal*. 
+
+
+[1] https://github.com/scieloorg/scielo_publishing_schema/issues
