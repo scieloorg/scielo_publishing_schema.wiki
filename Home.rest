@@ -410,3 +410,30 @@ de código:
 Os conteúdos "YYYYMMDD" e "mail@localhost" referem-se, respectivamente à
 data de finalização da revisão e ao e-mail do usuário que a realizou.
 
+Referências
+-----------
+
+1. Academia Brasileira de Letras – ABL. Vocabulário Ortográfico da
+   Língua Portuguesa. 5ª ed. 976 p. Rio de Janeiro: ABL, 2009. Acesso em
+   09/06/2016. Disponível em:
+   http://www.academia.org.br/nossa-lingua/vocabulario-ortografico
+
+2. Presidência da República. Manual de Redação. 2ª ed. rev. e atual. 140
+   p. Brasília: Casa Civil - Presidência da República, 2002. Acesso em
+   09/06/2016. Disponível em:
+   http://www.planalto.gov.br/ccivil_03/manual/manual.htm
+
+3. Senado Federal. Manual de Comunicação da Secom. Site online.
+   Brasília: Secretaria de Comunicação Social do Senado – Secom, 2016.
+   Acesso em 09/06/2016. Disponível em:
+   https://www12.senado.leg.br/manualdecomunicacao
+
+4. Serviço Social do Comércio - SESC. Manual de redação,estilo e
+   comunicação do Departamento Nacional do SESC. 2 ed. rev. e atual. 104
+   p., Rio de Janeiro: SESC, Departamento Nacional, 2013. Acesso em
+   31/05/2016. Disponível em:
+   http://www.sesc.com.br/wps/wcm/connect/d09b4a18-b770-4130-8722-041c9e0d3ae0/MRS_2%C2%BAEdicao_148x210mm_web.pdf?MOD=AJPERES
+
+5. Zope Corporation. RST - reStructuredText. Site online. 2016. Acesso
+   em 02/06/2016. Disponível em:
+   http://docutils.sourceforge.net/docs/user/rst/quickref.html
