@@ -289,4 +289,124 @@ artigos, gravados como um único arquivo.
 Ex.: Documento XML contendo o mesmo artigo em dois idiomas distintos.
 
 
+Elemento
+^^^^^^^^
+
+Compõe-se de uma ou duas *tags* que encerram um tipo específico de
+informação. Veja também: tag.
+
+Ex.: ``<abstract>Aqui encontra-se o texto de um resumo.</abstract>``
+
+Marcação
+^^^^^^^^
+
+Conjunto definido de elementos com função específica de classificar,
+formatar, agrupar, dividir, selecionar etc, um determinado conteúdo. Do
+inglês: *markup*.
+
+Ex.: ``<title>este é um título</title>, <p> <i>este texto aparece em
+itálico</i></p>``
+
+Tag
+^^^
+
+Cada parte de um elemento de marcação. Há em geral duas tags para cada
+elemento. Entretanto, pode ocorrer um elemento vazio que pode ser
+representado por apenas uma tag.
+
+    Ex.: ``<article><id>928493</id><lock /></article>``
+
+Estruturação
+''''''''''''
+
+Na descrição dos elementos, devem obrigatoriamente aparecer os seguintes
+itens, salvo quando especificado em contrário:
+
+1. Nome do elemento em formato de tag.
+
+    Ex.: ``<article-meta>``
+
+2. Aparece em: apresenta o contexto (elemento-pai) onde o elemento
+   ocorre, podendo ser uma lista.
+
+    Ex.: ``<journal-meta>``
+
+3. Atributos obrigatórios: lista somente os atributos obrigatórios ao
+   elemento descrito. Pode vir acompanhada de valores predefinidos e/ou
+   implícitos. Item opcional.
+
+    Ex. ``@journal-id-type``
+
+4. Ocorre: especifica a quantidade de ocorrências.
+
+    Ex. Uma vez
+
+5. Descrição do elemento.
+
+6. Exemplo(s).
+
+7. Nota(s). (se necessário)
+
+Formatação
+''''''''''
+
+Esta seção descreve os tipos de formatação e sua funcionalidade no
+texto. A formatação em si ocorrerá utilizando a linguagem de marcação
+*RST* (*reStructuredText*) cuja especificação encontra-se disponível em
+*Referências* sob `RST <#RST>`_.
+
+Itálico
+^^^^^^^
+
+Todas as palavras de origem estrangeira devem ser grafadas em itálico.
+As que contiverem siglas adjuntas, devem ser consideradas como expressão
+e também assim formatadas.
+
+Ex.
+
+    A *SciELO Publishing Schema* (SciELO PS) é composta pelas
+    especificações ...
+
+Nomes de publicações, empresas, instituições, projetos, técnicas,
+tecnologias, nomes de arquivos, normas, referências etc, também devem
+ser grafados em itálico com a finalidade de destacá-los do texto.
+
+Ex.
+
+    *FAPESP*; *ABNT*, *ISO*, *ReST*
+
+Negrito
+^^^^^^^
+
+Identifica palavras ou termos que devem ser substituídos por conteúdo
+adequado fornecido pelo usuário.
+
+Ex.:
+
+    **código-do-projeto**
+
+Fonte monoespaçada
+^^^^^^^^^^^^^^^^^^
+
+Utilizado para exemplos, trechos de código e referências estáticas a
+elementos e atributos do XML.
+
+Ex.:
+
+  ``<title-group>``
+
+  ``<article-title>The teaching of temporomandibular disorders and orofacial pain at undergraduate level in Brazilian dental schools</article-title>``
+
+  ``</title-group>``
+
+Notas de revisão
+''''''''''''''''
+
+Após cada revisão efetuada deve-se alterar (ou criar) o seguinte trecho
+de código:
+
+``.. {"reviewed\_on": "YYYYMMDD", "by": "mail@localhost"}``
+
+Os conteúdos "YYYYMMDD" e "mail@localhost" referem-se, respectivamente à
+data de finalização da revisão e ao e-mail do usuário que a realizou.
 
