@@ -55,9 +55,7 @@ Embora seja um parágrafo relativamente curto, poderia ser simplificado:
     ``<abstract>`` contém obrigatoriamente um elemento *<title>* que
     especifica o título do resumo.
 
-.. note:: foram também revisados os termos preferidos e as convenções e
-nomenclaturas (em vermelho). O termo <abstract> aparece repetidas vezes
-para facilitar o entendimento.
+.. note:: foram também revisados os termos preferidos e as convenções e nomenclaturas (em vermelho). O termo <abstract> aparece repetidas vezes para facilitar o entendimento.
 
 O texto deve ser capaz de responder a seis possíveis perguntas: quem, o
 que, quando, como, onde e por que. Este é o *método Kipling* (5W1H) para
@@ -118,9 +116,9 @@ Poderia ser reescrito como:
     A *SciELO Publishing Schema* (SciELO PS) é composta pelas
     especificações:
 
--  *NISO JATS Journal Publishing DTD*, versão 1.0;
+    -  *NISO JATS Journal Publishing DTD*, versão 1.0;
 
--  Estilo SciELO com regras especializadas da Metodologia SciELO.
+    -  Estilo SciELO com regras especializadas da Metodologia SciELO.
 
     Os usuários deste guia devem possuir conhecimentos prévios de XML e
     DTD.
@@ -185,33 +183,33 @@ Reorganizado:
 
     Contém os metadados do artigo, cujos elementos básicos são:
 
--  DOI;
+    -  DOI;
 
--  seção (de acordo com o sumário do periódico);
+    -  seção (de acordo com o sumário do periódico);
 
--  título(s) do artigo;
+    -  título(s) do artigo;
 
--  autor(es) e respectiva(s) afiliação(ões) e notas;
+    -  autor(es) e respectiva(s) afiliação(ões) e notas;
 
--  data de publicação;
+    -  data de publicação;
 
--  volume;
+    -  volume;
 
--  número;
+    -  número;
 
--  paginação do artigo;
+    -  paginação do artigo;
 
--  resumo(s);
+    -  resumo(s);
 
--  palavras-chave;
+    -  palavras-chave;
 
--  histórico;
+    -  histórico;
 
--  indicação da licença de uso Creative Commons;
+    -  indicação da licença de uso Creative Commons;
 
--  contagem de elementos; e
+    -  contagem de elementos; e
 
--  dados de financiamento (se houver).
+    -  dados de financiamento (se houver).
 
 Os principais problemas em relação à clareza de informação são:
 
@@ -250,3 +248,4 @@ Ex.
     pobres, cidadãos, famílias".
 
     O ministro disse: "Não foi possível salvar a economia."
+
