@@ -255,3 +255,19 @@ Horários
 Usar o formato 00h00m.
 
 Ex. 9h30, 14h00.
+
+Para mais orientações de ortografia, acentuação e pontuação,
+encontram-se disponíveis online os seguintes recursos cujos endereços
+estão listados na seção de Referências:
+
+-  Vocabulário ortográfico da Academia Brasileira de Letras;
+
+-  Manual de Redação e Estilo do Estadão;
+
+-  Manual de Redação da Presidência da República;
+
+-  Manual de Redação, Estilo e Comunicação do SESC;
+
+-  Manual de Comunicação da Secom.
+
+
