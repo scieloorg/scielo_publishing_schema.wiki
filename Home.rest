@@ -413,7 +413,7 @@ data de finalização da revisão e ao e-mail do usuário que a realizou.
 Referências
 -----------
 
-.. __:
+.. _id1:
 
 1. Academia Brasileira de Letras – ABL. Vocabulário Ortográfico da
    Língua Portuguesa. 5ª ed. 976 p. Rio de Janeiro: ABL, 2009. Acesso em
