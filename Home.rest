@@ -9,7 +9,7 @@ ou pertinentes ao *Guia de uso de elementos e atributos XML para
 documentos que seguem a implementação SciELO Publishing Schema*, e foi
 baseado em alguns documentos, a saber:
 
--  `Vocabulário Ortográfico da Língua Portuguesa`__ da *Academia
+-  Vocabulário Ortográfico da Língua Portuguesa__ da *Academia
    Brasileira de Letras*;
 
 -  `Manual de redação, estilo e comunicação do Departamento Nacional do
@@ -413,7 +413,7 @@ data de finalização da revisão e ao e-mail do usuário que a realizou.
 Referências
 -----------
 
-.. _`Vocabulário Ortográfico da Língua Portuguesa`:
+.. _Vocabulário Ortográfico da Língua Portuguesa:
 
 1. Academia Brasileira de Letras – ABL. Vocabulário Ortográfico da
    Língua Portuguesa. 5ª ed. 976 p. Rio de Janeiro: ABL, 2009. Acesso em
