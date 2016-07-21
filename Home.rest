@@ -38,21 +38,21 @@ Evitar intercalações excessivas ou ordens inversas desnecessárias.
 Ex.
 
     Tag que identifica o resumo do artigo e não deve conter informação
-    de atributo *@xml:lang*. Embora em via de regra esse elemento ocorra
+    de atributo ``@xml:lang``. Embora em via de regra esse elemento ocorra
     zero ou mais vezes, ele se faz obrigatório quando *elemento-article*
-    for declarado com o atributo *@article-type="research-article"* ou
-    *@article-type="review-article"*. Em *<abstract>* deve ser inserido
+    for declarado com o atributo ``@article-type="research-article"`` ou
+    ``@article-type="review-article"``. Em ``<abstract>`` deve ser inserido
     um elemento *title* para especificar o título do resumo.
 
 Embora seja um parágrafo relativamente curto, poderia ser simplificado:
 
     Elemento que identifica o resumo de um artigo. Não deve conter o
-    atributo *@xml:lang*. Embora <abstract> possa não ocorrer, faz-se
-    obrigatório quando <*article-meta>* for declarado com atributo
-    *@article-type="research-article"* ou
-    *@article-type="review-article"*.
+    atributo ``@xml:lang``. Embora ``<abstract>`` possa não ocorrer, faz-se
+    obrigatório quando ``<article-meta>`` for declarado com atributo
+    ``@article-type="research-article"`` ou
+    ``@article-type="review-article"``.
 
-    *<abstract>* contém obrigatoriamente um elemento <*title>* que
+    ``<abstract>`` contém obrigatoriamente um elemento *<title>* que
     especifica o título do resumo.
 
 .. note:: foram também revisados os termos preferidos e as convenções e
@@ -78,21 +78,20 @@ Ex.
 Portanto:
 
     O que?
-      SciELO (*Scientific Electronic Library Online*) é um modelo para a publicação eletrônica cooperativa de 
+      SciELO (*Scientific Electronic Library Online*) é um modelo para a publicação eletrônica cooperativa de periódicos científicos na *Internet*,
 
-periódicos científicos na *Internet*,
+    Como?
+      desenvolvido cooperativamente
 
     Quem?
-      desenvolvido cooperativamente entre *FAPESP*, *BIREME* e outras instituições
+      entre *FAPESP*, *BIREME* e outras instituições
 
     Quando?
       desde 1997.
 
     Porque?
       Nascido para responder às necessidades da comunicação científica
-      proporciona uma maior visibilidade e acesso a sua literatura científica, além de estatísticas 
-
-bibliométricas e de uso.
+      proporciona uma maior visibilidade e acesso a sua literatura científica, além de estatísticas bibliométricas e de uso.
 
     Onde?
       nos países em desenvolvimento - particularmente na América Latina e Caribe -,
