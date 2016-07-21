@@ -255,34 +255,3 @@ Horários
 Usar o formato 00h00m.
 
 Ex. 9h30, 14h00.
-
-Para mais orientações de ortografia, acentuação e pontuação,
-encontram-se disponíveis online os seguintes recursos cujos endereços
-estão listados na seção de Referências:
-
--  Vocabulário ortográfico da Academia Brasileira de Letras;
-
--  Manual de Redação e Estilo do Estadão;
-
--  Manual de Redação da Presidência da República;
-
--  Manual de Redação, Estilo e Comunicação do SESC;
-
--  Manual de Comunicação da Secom.
-
-Padrões utilizados
-------------------
-
-Terminologia
-~~~~~~~~~~~~
-
-Encontram-se listados abaixo os termos preferidos para uso na
-documentação.
-
-Documento
-^^^^^^^^^
-
-Conjunto de dados descrito em formato XML, referente a um ou mais
-artigos, gravados como um único arquivo.
-
-Ex.: Documento XML contendo o mesmo artigo em dois idiomas distintos.
